@@ -15,9 +15,24 @@ A five-star review changes Juniper Table’s average from **4.5 to 4.7**. Editin
 
 ## App screens
 
-| Restaurants | Street food | Guest review | Forum |
-| :---: | :---: | :---: | :---: |
-| [![Restaurant list and rating filter](docs/images/restaurants.png)](docs/images/restaurants.png) | [![Market stalls in the street food list](docs/images/street.png)](docs/images/street.png) | [![Juniper Table after adding a five-star review](docs/images/review.png)](docs/images/review.png) | [![Sample questions and replies](docs/images/forum.png)](docs/images/forum.png) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="25%" align="center">Res&shy;tau&shy;rants</th>
+      <th width="25%" align="center">Street food</th>
+      <th width="25%" align="center">Guest review</th>
+      <th width="25%" align="center">Forum</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><a href="docs/images/restaurants.png"><img src="docs/images/restaurants.png" width="100%" alt="Restaurant list and rating filter"></a></td>
+      <td align="center"><a href="docs/images/street.png"><img src="docs/images/street.png" width="100%" alt="Market stalls in the street food list"></a></td>
+      <td align="center"><a href="docs/images/review.png"><img src="docs/images/review.png" width="100%" alt="Juniper Table after adding a five-star review"></a></td>
+      <td align="center"><a href="docs/images/forum.png"><img src="docs/images/forum.png" width="100%" alt="Sample questions and replies"></a></td>
+    </tr>
+  </tbody>
+</table>
 
 *Captured on an Android 12 emulator running the offline edition. Select an image for the full-size screen.*
 
