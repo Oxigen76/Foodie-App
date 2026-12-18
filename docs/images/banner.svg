@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="252" viewBox="0 0 1120 252" role="img" aria-labelledby="title description">
+  <title id="title">Foodie App</title>
+  <desc id="description">An Android phone with a serving dish, cutlery and a restaurant review.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#081326"/><stop offset="1" stop-color="#0c293c"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#70d7ed" opacity=".17"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="252" rx="18" fill="url(#bg)"/>
+  <rect x="537" width="583" height="252" rx="18" fill="url(#grid)"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="55" y="61" fill="#65eee1" font-size="18" font-weight="bold" letter-spacing="3">MOBILE APP DEVELOPMENT  /  2021–22</text>
+    <text x="51" y="148" fill="#f5f9ff" font-size="78" font-weight="bold" letter-spacing="-3">Foodie App</text>
+    <text x="55" y="202" fill="#bed4e8" font-size="29">Restaurant and street food reviews on Android</text>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="#0a1c30">
+    <g stroke="#68ccdf">
+      <rect x="777" y="26" width="120" height="200" rx="21"/>
+      <path d="M817 39H857M822 212H852"/>
+      <rect x="788" y="52" width="98" height="145" rx="8" fill="#123549" stroke-width="2"/>
+    </g>
+    <g stroke="#65eee1">
+      <path d="M803 122A34 34 0 0 1 871 122ZM799 129H875M837 88V82M832 82H842"/>
+      <path d="M808 151H866M808 164H853M808 177H841" stroke="#68ccdf" stroke-width="3"/>
+      <path d="M724 76V107Q724 118 735 118Q746 118 746 107V76M735 76V175M724 105H746"/>
+      <path d="M934 175V134H921Q921 87 934 76Z"/>
+      <path d="M905 46H998Q1009 46 1009 57V88Q1009 99 998 99H975L959 113V99H905Q895 99 895 88V57Q895 46 905 46Z" fill="#123549" transform="translate(37 83)"/>
+    </g>
+    <g fill="#ffae77" stroke="#ffae77" stroke-width="1.5">
+      <path id="star" d="M963 145L966 152L974 153L968 159L970 167L963 163L956 167L958 159L952 153L960 152Z"/>
+      <use href="#star" x="27"/><use href="#star" x="54"/>
+    </g>
+  </g>
+</svg>

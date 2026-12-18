@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="-14 -14 124 124" role="img" aria-labelledby="title">
+  <title id="title">Foodie App – fork and fruit map marker</title>
+  <rect width="124" height="124" x="-14" y="-14" rx="30" fill="#142D2B"/>
+  <path fill="#FF965B" d="M48,23 C28,13 10,28 10,48 C10,66 30,81 44,92 Q48,95 52,92 C66,81 86,66 86,48 C86,28 68,13 48,23 Z"/>
+  <path fill="#B8EDC8" d="M47,17 C47,5 57,1 72,2 C70,14 61,19 47,17 Z"/>
+  <path fill="#142D2B" d="M33,36 Q33,32 36,32 Q39,32 39,36 L39,46 Q39,49 42,49 Q45,49 45,46 L45,35 Q45,31 48,31 Q51,31 51,35 L51,46 Q51,49 54,49 Q57,49 57,46 L57,36 Q57,32 60,32 Q63,32 63,36 L63,48 C63,56 59,59 53,61 L53,74 Q53,79 48,79 Q43,79 43,74 L43,61 C37,59 33,56 33,48 Z"/>
+</svg>
